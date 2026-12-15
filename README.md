@@ -50,6 +50,10 @@ Menu **Build > WebGL (browser build)**, or:
 Unity.exe -batchmode -quit -projectPath . -executeMethod WebGLBuildTool.Build -logFile build.log
 ```
 
+## Web version
+
+`web/index.html` is a faithful HTML5 port of this game (same level, rules and controls), so it runs instantly in any browser and powers the [Hugging Face Space](https://huggingface.co/spaces/Saadullah11011/crystal-rush-3d). Open the file locally to play offline.
+
 ## Author
 
 Made by **Saad Ullah**: AI engineer, trainer and game developer.
