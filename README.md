@@ -4,6 +4,8 @@ A third-person 3D collect-a-thon made in **Unity 6 (URP, C#)**. Explore a floati
 
 **[Play it in your browser on Hugging Face](https://huggingface.co/spaces/Saadullah11011/crystal-rush-3d)**
 
+**[Download the Android app (APK)](https://github.com/Sullah11011/crystal-rush-3d/raw/main/android/CrystalRush3D.apk)**: on-screen touch controls, works offline, Android 7 and newer.
+
 ![Crystal Rush 3D screenshot](docs/screenshot.png)
 
 ## How to play
@@ -21,6 +23,12 @@ Collect every crystal before time runs out. Gold crystals are worth more and add
 | Restart (end screen / pause) | R or Enter |
 
 Tip: yellow pads launch you up to the floating sky platforms, each with a gold crystal.
+
+## Android app
+
+[`android/CrystalRush3D.apk`](android/CrystalRush3D.apk) is a signed Android build of this game with on-screen touch controls. It runs the same HTML5 port as the browser version, full screen and offline.
+
+To install it, download the APK on your phone and tap it. The first time, Android asks you to allow installs from that app (for example Chrome or Files).
 
 ## Code (`Assets/CrystalRush/Scripts`)
 
